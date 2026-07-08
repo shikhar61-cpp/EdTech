@@ -34,7 +34,7 @@ The project was envisioned to address the growing need for personalized and acce
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/YOUR_USERNAME/EdTech.git
+   git clone https://github.com/shikhar61-cpp/EdTech.git
    cd EdTech
    ```
 
